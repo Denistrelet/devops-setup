@@ -47,3 +47,5 @@ Generated HTML docs are written to:
 
 This starter uses the `random_pet` resource to keep it cloud-agnostic.
 Replace files under `terraform/` with your real AWS/Azure/GCP resources when ready.
+
+Branch protection PR test.
