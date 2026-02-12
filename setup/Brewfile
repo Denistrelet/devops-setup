@@ -1,0 +1,84 @@
+# DevOps 2026 baseline for macOS (Apple Silicon)
+# Install with: brew bundle --file=setup/Brewfile
+
+# Taps
+# (homebrew/core and cask are implicit)
+tap "hashicorp/tap"
+tap "derailed/k9s"
+tap "anchore/grype"
+
+# Core CLI
+brew "git"
+brew "gh"
+brew "git-lfs"
+brew "jq"
+brew "yq"
+brew "ripgrep"
+brew "fd"
+brew "fzf"
+brew "wget"
+brew "tmux"
+brew "tree"
+brew "watch"
+brew "gnu-sed"
+brew "gnu-tar"
+brew "coreutils"
+
+# Runtime / build tools
+brew "mise"
+brew "pre-commit"
+brew "shellcheck"
+brew "shfmt"
+
+# Infrastructure as Code
+brew "hashicorp/tap/terraform"
+brew "terragrunt"
+brew "tflint"
+brew "tfsec"
+brew "checkov"
+brew "opentofu"
+
+# Containers and Kubernetes
+brew "docker"
+brew "colima"
+brew "kubectl"
+brew "kubectx"
+brew "kubernetes-helm"
+brew "kustomize"
+brew "kind"
+brew "minikube"
+brew "skaffold"
+brew "derailed/k9s/k9s"
+
+# Cloud CLIs
+brew "awscli"
+brew "azure-cli"
+cask "google-cloud-sdk"
+
+# Security and supply chain
+brew "gnupg"
+brew "age"
+brew "sops"
+brew "trivy"
+brew "cosign"
+brew "syft"
+brew "anchore/grype/grype"
+
+# CI/CD and automation helpers
+brew "act"
+brew "go-task"
+brew "doxygen"
+brew "graphviz"
+
+# Datastores and API tooling
+brew "postgresql@16"
+brew "redis"
+brew "httpie"
+brew "k6"
+
+# Useful desktop apps
+cask "iterm2"
+cask "visual-studio-code"
+cask "orbstack"
+cask "1password"
+cask "raycast"
